@@ -21,8 +21,8 @@ input[name=t]{display:none}
 nav{position:sticky;top:0;z-index:5;display:flex;overflow-x:auto;background:#fff;border-bottom:1px solid var(--linea)}
 nav label{flex:1 0 auto;padding:12px 14px;font-size:14px;font-weight:600;color:var(--grigio);text-align:center;white-space:nowrap;cursor:pointer;border-bottom:3px solid transparent}
 .s{display:none;padding:14px 14px 40px}
-#t1:checked~nav label[for=t1],#t2:checked~nav label[for=t2],#t3:checked~nav label[for=t3],#t4:checked~nav label[for=t4],#t5:checked~nav label[for=t5],#t6:checked~nav label[for=t6]{color:var(--blu);border-bottom-color:var(--rosso)}
-#t1:checked~#s1,#t2:checked~#s2,#t3:checked~#s3,#t4:checked~#s4,#t5:checked~#s5,#t6:checked~#s6{display:block}
+#t1:checked~nav label[for=t1],#t2:checked~nav label[for=t2],#t3:checked~nav label[for=t3],#t4:checked~nav label[for=t4],#t5:checked~nav label[for=t5],#t6:checked~nav label[for=t6],#t7:checked~nav label[for=t7]{color:var(--blu);border-bottom-color:var(--rosso)}
+#t1:checked~#s1,#t2:checked~#s2,#t3:checked~#s3,#t4:checked~#s4,#t5:checked~#s5,#t6:checked~#s6,#t7:checked~#s7{display:block}
 .card{background:#fff;border-radius:14px;padding:14px 16px;margin:0 0 12px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
 .card h2{margin:0 0 6px;font-size:18px;color:var(--blu)}
 .card h3{margin:12px 0 4px;font-size:15px;color:var(--blu)}
@@ -62,12 +62,14 @@ a{color:#13315c}
 <input type="radio" name="t" id="t4">
 <input type="radio" name="t" id="t5">
 <input type="radio" name="t" id="t6">
+<input type="radio" name="t" id="t7">
 <nav>
   <label for="t1">Programma</label>
   <label for="t2">Percorsi</label>
   <label for="t3">Voli e hotel</label>
   <label for="t4">Biglietti</label>
   <label for="t5">Documenti</label>
+  <label for="t7">eSIM</label>
   <label for="t6">Info utili</label>
 </nav>
 
@@ -212,7 +214,7 @@ a{color:#13315c}
       <tr><td>Cena al Peak, sab 16</td><td><span class="tag dafare">da prenotare</span><br>subito, tavolo alla finestra<br><a class="btn " href="https://www.peaknyc.com/" target="_blank" rel="noopener">Prenota il Peak</a></td></tr>
       <tr><td>Edge al tramonto, sab 16</td><td><span class="tag dafare">da comprare</span><br>entro il 2-3 gennaio, fascia del tramonto<br><a class="btn " href="https://www.edgenyc.com/" target="_blank" rel="noopener">Biglietti Edge</a></td></tr>
       <tr><td>Statua della Libertà, dom 17</td><td><span class="tag dafare">da comprare</span><br>solo sul sito ufficiale, attenti ai siti che rivendono<br><a class="btn " href="https://www.statuecitycruises.com/" target="_blank" rel="noopener">Biglietti Statua</a></td></tr>
-      <tr><td>eSIM internet (simyousoon)</td><td><span class="tag ok">comprate</span><br>2 illimitate da 10 giorni. Installarle a casa con il Wi-Fi, una per telefono; partono all'arrivo negli Stati Uniti</td></tr>
+      <tr><td>eSIM internet (simyousoon)</td><td><span class="tag ok">comprate</span><br>2 illimitate da 10 giorni. Come installarle: scheda «eSIM»</td></tr>
       <tr><td>Broadway, mar 19</td><td><span class="tag forse">sul posto</span><br>lotteria TodayTix o TKTS<br><a class="btn " href="https://www.todaytix.com/" target="_blank" rel="noopener">TodayTix</a><a class="btn chiaro" href="https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/" target="_blank" rel="noopener">TKTS</a></td></tr>
     </table>
     <p class="nota">Quando comprate un biglietto, mandalo a Sofia in chat: lo aggiunge qui, con il codice QR.</p></div>
@@ -231,6 +233,52 @@ a{color:#13315c}
 </section>
 
 <!-- INFO UTILI -->
+<!-- ESIM -->
+<section class="s" id="s7">
+  <div class="card"><h2>Internet in America: le due eSIM</h2>
+    <p>Abbiamo due eSIM <b>simyousoon</b>, internet illimitato per 10 giorni: <b>eSIM 1</b> per Pasquale, <b>eSIM 2</b> per Carmen. Sono solo internet, senza un numero americano.</p>
+    <ul><li>Installatele <b>a casa, con il Wi-Fi</b>, qualche giorno prima di partire. I 10 giorni partono solo quando arrivate negli Stati Uniti</li>
+    <li><b>Ognuna va installata una volta sola, sul telefono giusto.</b> Non installate l'eSIM di Carmen sull'iPhone di Pasquale</li>
+    <li><b>Non cancellatela</b> dal telefono dopo averla installata: di solito non si può rimettere</li>
+    <li>Le chiamate e i messaggi si fanno con <b>WhatsApp</b></li></ul></div>
+
+  <div class="card"><div class="data">Pasquale · iPhone</div><h2>Installare l'eSIM 1</h2>
+    <ol><li>Collegatevi al Wi-Fi di casa</li>
+    <li>Aprite l'app <b>simyousoon</b> → «Gestisci le tue eSIM» → selezionate <b>eSIM 1</b> → <b>Installa</b></li>
+    <li>L'iPhone apre «Attiva eSIM»: toccate <b>Continua</b> e aspettate qualche minuto</li>
+    <li>Quando chiede un nome per la linea, scrivete <b>USA</b></li>
+    <li>Quando chiede la <b>linea principale</b> per chiamate, SMS e iMessage, lasciate la SIM italiana</li>
+    <li>Per i <b>dati cellulare</b>, per ora lasciate la SIM italiana: si cambia all'arrivo</li></ol>
+    <p class="nota">Se l'app non apre l'installazione: nell'eSIM 1 cercate il codice QR, poi andate in Impostazioni → Cellulare → Aggiungi eSIM → Usa codice QR.</p></div>
+
+  <div class="card"><div class="data">Carmen · Samsung</div><h2>Installare l'eSIM 2</h2>
+    <p><b>Prima controllate che il telefono abbia l'eSIM.</b> Componete <b>*#06#</b>: se compare il codice <b>EID</b>, va bene. Oppure andate in Impostazioni → Connessioni → Gestione SIM e cercate la voce «Aggiungi eSIM».</p>
+    <ol><li>Pasquale apre l'app simyousoon, seleziona <b>eSIM 2</b> e prende il <b>codice QR</b>, con il tasto Condividi o con uno screenshot. Poi lo manda a Carmen su WhatsApp</li>
+    <li>Carmen, collegata al Wi-Fi di casa, apre il QR su un <b>altro schermo</b>, cioè il computer o il telefono di Pasquale, perché la fotocamera non può inquadrare il telefono stesso</li>
+    <li>Impostazioni → <b>Connessioni</b> → <b>Gestione SIM</b> → <b>Aggiungi eSIM</b> → «Scansiona codice QR» → inquadra il codice</li>
+    <li>Conferma e aspetta qualche minuto. Poi chiama la nuova SIM <b>USA</b>, toccandola in Gestione SIM</li>
+    <li>In Gestione SIM, per <b>chiamate e messaggi</b> lasciate la SIM italiana. Per i <b>dati mobili</b>, per ora, sempre la SIM italiana</li></ol>
+    <p class="nota">Se lo scanner chiede un «codice di attivazione», nell'app simyousoon c'è anche l'installazione manuale con codici da copiare.</p></div>
+
+  <div class="card"><h2>Appena atterrati al JFK</h2>
+    <h3>iPhone</h3>
+    <ol><li>Impostazioni → Cellulare → <b>Dati cellulare</b>: scegliete <b>USA</b></li>
+    <li>Toccate la linea <b>USA</b> e accendete <b>Roaming dati</b></li>
+    <li>Toccate la linea <b>italiana</b> e spegnete <b>Roaming dati</b></li></ol>
+    <h3>Samsung</h3>
+    <ol><li>Impostazioni → Connessioni → Gestione SIM → <b>Dati mobili</b>: scegliete <b>USA</b></li>
+    <li>Impostazioni → Connessioni → Reti mobili → accendete <b>Roaming dati</b>: vale per la SIM dei dati, cioè la USA</li></ol>
+    <p>Dopo 1-2 minuti, in alto, compare la rete americana. Se no, spegnete e riaccendete il telefono, oppure mettete e togliete la modalità aereo.</p>
+    <p class="nota">La SIM italiana resta attiva per le chiamate e gli SMS normali, compresi i codici della banca. Se rispondete a una chiamata normale, paga il roaming del vostro operatore: meglio richiamare con WhatsApp.</p></div>
+
+  <div class="card"><h2>Se qualcosa non va</h2>
+    <ul><li><b>Assistenza simyousoon:</b> chat nell'app, in italiano, 24 ore su 24</li>
+    <li><b>Internet da un telefono all'altro:</b> si può condividere con l'hotspot. iPhone: Impostazioni → Hotspot personale. Samsung: Connessioni → Hotspot mobile e tethering</li>
+    <li><b>Wi-Fi gratis</b> in hotel (citizenM), nelle stazioni e in molti bar e negozi</li>
+    <li><b>Rimborso:</b> entro 14 giorni dall'acquisto (fatto il 28/12), solo se l'eSIM <b>non</b> è stata installata</li>
+    <li>In regalo c'è anche un'eSIM da 1 GB: si tiene come riserva</li></ul></div>
+</section>
+
 <section class="s" id="s6">
   <div class="card"><h2>Emergenze</h2>
     <table>
